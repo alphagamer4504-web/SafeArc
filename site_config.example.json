@@ -1,0 +1,18 @@
+{
+  "zone": {
+    "pixel_polygon": [[100, 470], [540, 470], [360, 170], [280, 170]],
+    "width_m": 7.0,
+    "length_m": 80.0
+  },
+  "approach_sign": -1,
+  "curve": {
+    "name": "NH-XX km 42.3 curve",
+    "radius_m": 120.0,
+    "superelevation": 0.06,
+    "grade_pct": -3.0,
+    "sight_distance_m": 120.0
+  },
+  "weather": "dry",
+  "vision": {"contrast_lo": 12.0, "contrast_hi": 30.0, "sharp_lo": 20.0, "sharp_hi": 120.0},
+  "alert": {"caution_ratio": 0.9, "warning_ratio": 1.0, "danger_ratio": 1.2}
+}

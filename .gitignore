@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+output/
+demo_clips/
+demo_real/
+*.mp4
+*.avi
